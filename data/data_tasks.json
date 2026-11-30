@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-26 04:01",
+  "updated_at": "2026-11-30 08:37",
   "period_label": "Ott - Nov 2026",
   "kpi": {
-    "total": 1313,
-    "completed": 1247,
-    "sla_on_time_pct": 95.6,
-    "active": 60,
+    "total": 1384,
+    "completed": 1326,
+    "sla_on_time_pct": 95.8,
+    "active": 54,
     "late": 15
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 1132,
-      "active": 42,
+      "completed": 1199,
+      "active": 38,
       "late": 15
     },
     {
       "name": "Milano",
-      "completed": 69,
-      "active": 3,
+      "completed": 80,
+      "active": 0,
       "late": 0
     }
   ],
@@ -62,7 +62,10 @@
       "11-20",
       "11-23",
       "11-24",
-      "11-25"
+      "11-25",
+      "11-26",
+      "11-27",
+      "11-30"
     ],
     "values": [
       20,
@@ -103,7 +106,10 @@
       53,
       37,
       33,
-      34
+      34,
+      46,
+      31,
+      2
     ]
   },
   "programmate": [
@@ -129,51 +135,51 @@
     },
     {
       "label": "Idraulico",
-      "value": 71
+      "value": 72
     },
     {
       "label": "Elettrico",
-      "value": 171
+      "value": 177
     },
     {
       "label": "Manutenzioni",
-      "value": 274
+      "value": 286
     },
     {
       "label": "Pulizie",
-      "value": 414
+      "value": 428
     }
   ],
   "correttive": {
-    "total": 317,
+    "total": 355,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 139,
+        "value": 155,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 52
+            "value": 58
           },
           {
             "name": "Allestimenti",
-            "value": 23
+            "value": 25
           },
           {
             "name": "Badge aziendali",
-            "value": 16
+            "value": 17
           },
           {
             "name": "Mouse/Tastiera",
-            "value": 14
+            "value": 15
           },
           {
             "name": "Service Desk IT",
-            "value": 12
+            "value": 13
           },
           {
             "name": "Locker",
-            "value": 8
+            "value": 11
           },
           {
             "name": "Facchinaggio",
@@ -184,26 +190,26 @@
             "value": 4
           },
           {
-            "name": "Stampanti",
-            "value": 2
+            "name": "Riparazione Stampanti, Fotocopiatrici, Fax, Reintegro carta, cambio toner",
+            "value": 4
           },
           {
-            "name": "Riparazione Stampanti, Fotocopiatrici, Fax, Reintegro carta, cambio toner",
+            "name": "Stampanti",
             "value": 2
           }
         ]
       },
       {
         "name": "Pulizia",
-        "value": 62,
+        "value": 66,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 54
+            "value": 56
           },
           {
             "name": "Straordinaria",
-            "value": 3
+            "value": 5
           },
           {
             "name": "Serv. igienici",
@@ -221,15 +227,15 @@
       },
       {
         "name": "Manut. Edili",
-        "value": 41,
+        "value": 46,
         "children": [
           {
-            "name": "Edili Altro",
-            "value": 20
+            "name": "Riparazione Arredi/Infissi",
+            "value": 22
           },
           {
-            "name": "Riparazione Arredi/Infissi",
-            "value": 18
+            "name": "Edili Altro",
+            "value": 21
           },
           {
             "name": "Opere murarie",
@@ -239,11 +245,11 @@
       },
       {
         "name": "Catering/Vending",
-        "value": 21,
+        "value": 23,
         "children": [
           {
             "name": "Catering/Vend.",
-            "value": 11
+            "value": 13
           },
           {
             "name": "Distr. Automatici",
@@ -253,32 +259,32 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 17,
+        "value": 18,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 17
+            "value": 18
           }
         ]
       },
       {
         "name": "Elettrico/Dati",
-        "value": 12,
+        "value": 14,
         "children": [
           {
             "name": "Elettrico/Dati - Altro",
             "value": 6
           },
           {
-            "name": "Torrette/Prese",
-            "value": 2
-          },
-          {
             "name": "Cavi elettrici/dati danneggiati",
-            "value": 2
+            "value": 3
           },
           {
             "name": "Illuminazione",
+            "value": 3
+          },
+          {
+            "name": "Torrette/Prese",
             "value": 2
           }
         ]
@@ -306,12 +312,22 @@
         ]
       },
       {
+        "name": "Personnel Services",
+        "value": 7,
+        "children": [
+          {
+            "name": "Onboarding Persone",
+            "value": 7
+          }
+        ]
+      },
+      {
         "name": "Ass. Tecn. Tririga",
-        "value": 5,
+        "value": 6,
         "children": [
           {
             "name": "Gestione Account",
-            "value": 3
+            "value": 4
           },
           {
             "name": "Reservation",
