@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-01 04:01",
+  "updated_at": "2026-12-02 04:01",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 802,
-    "completed": 749,
-    "sla_on_time_pct": 96.1,
-    "active": 49,
+    "total": 911,
+    "completed": 776,
+    "sla_on_time_pct": 96.3,
+    "active": 130,
     "late": 19
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 670,
-      "active": 29,
+      "completed": 697,
+      "active": 87,
       "late": 19
     },
     {
       "name": "Milano",
       "completed": 57,
-      "active": 0,
+      "active": 20,
       "late": 0
     }
   ],
@@ -71,7 +71,7 @@
       46,
       31,
       54,
-      24,
+      51,
       3,
       1,
       1,
@@ -80,16 +80,16 @@
   },
   "programmate": [
     {
-      "label": "Antincendio",
-      "value": 4
+      "label": "Meter Reading",
+      "value": 8
     },
     {
-      "label": "Meter Reading",
-      "value": 4
+      "label": "Antincendio",
+      "value": 12
     },
     {
       "label": "Edili",
-      "value": 11
+      "value": 12
     },
     {
       "label": "Sicurezza - Preventive",
@@ -97,38 +97,42 @@
     },
     {
       "label": "Climatizzazione",
-      "value": 16
+      "value": 25
     },
     {
       "label": "Idraulico",
-      "value": 56
+      "value": 64
     },
     {
       "label": "Elettrico",
-      "value": 91
+      "value": 106
     },
     {
       "label": "Manutenzioni",
-      "value": 140
+      "value": 169
     },
     {
       "label": "Pulizie",
-      "value": 228
+      "value": 247
     }
   ],
   "correttive": {
-    "total": 237,
+    "total": 253,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 100,
+        "value": 112,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 46
+            "value": 53
           },
           {
             "name": "Allestimenti",
+            "value": 11
+          },
+          {
+            "name": "Badge aziendali",
             "value": 10
           },
           {
@@ -136,16 +140,12 @@
             "value": 9
           },
           {
-            "name": "Badge aziendali",
+            "name": "Mouse/Tastiera",
             "value": 9
           },
           {
-            "name": "Mouse/Tastiera",
-            "value": 7
-          },
-          {
             "name": "Facchinaggio",
-            "value": 6
+            "value": 7
           },
           {
             "name": "Service Desk IT",
@@ -207,11 +207,11 @@
       },
       {
         "name": "Manut. Edili",
-        "value": 25,
+        "value": 27,
         "children": [
           {
             "name": "Riparazione Arredi/Infissi",
-            "value": 15
+            "value": 17
           },
           {
             "name": "Edili Altro",
@@ -225,11 +225,11 @@
       },
       {
         "name": "Catering/Vending",
-        "value": 12,
+        "value": 13,
         "children": [
           {
             "name": "Catering/Vend.",
-            "value": 6
+            "value": 7
           },
           {
             "name": "Distr. Automatici",
@@ -239,11 +239,11 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 7,
+        "value": 8,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 7
+            "value": 8
           }
         ]
       },
