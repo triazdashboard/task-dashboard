@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-02 04:01",
+  "updated_at": "2026-12-03 04:01",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 911,
-    "completed": 776,
-    "sla_on_time_pct": 96.3,
-    "active": 130,
-    "late": 19
+    "total": 940,
+    "completed": 823,
+    "sla_on_time_pct": 96,
+    "active": 110,
+    "late": 17
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 697,
-      "active": 87,
-      "late": 19
+      "completed": 734,
+      "active": 72,
+      "late": 17
     },
     {
       "name": "Milano",
-      "completed": 57,
-      "active": 20,
+      "completed": 65,
+      "active": 18,
       "late": 0
     }
   ],
@@ -72,7 +72,7 @@
       31,
       54,
       51,
-      3,
+      50,
       1,
       1,
       1
@@ -105,31 +105,31 @@
     },
     {
       "label": "Elettrico",
-      "value": 106
+      "value": 109
     },
     {
       "label": "Manutenzioni",
-      "value": 169
+      "value": 175
     },
     {
       "label": "Pulizie",
-      "value": 247
+      "value": 254
     }
   ],
   "correttive": {
-    "total": 253,
+    "total": 266,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 112,
+        "value": 120,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 53
+            "value": 56
           },
           {
             "name": "Allestimenti",
-            "value": 11
+            "value": 16
           },
           {
             "name": "Badge aziendali",
@@ -181,11 +181,11 @@
       },
       {
         "name": "Pulizia",
-        "value": 35,
+        "value": 36,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 27
+            "value": 28
           },
           {
             "name": "Straordinaria",
@@ -207,11 +207,11 @@
       },
       {
         "name": "Manut. Edili",
-        "value": 27,
+        "value": 28,
         "children": [
           {
             "name": "Riparazione Arredi/Infissi",
-            "value": 17
+            "value": 18
           },
           {
             "name": "Edili Altro",
@@ -239,25 +239,25 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 8,
+        "value": 9,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 8
+            "value": 9
           }
         ]
       },
       {
         "name": "Elettrico/Dati",
-        "value": 7,
+        "value": 9,
         "children": [
+          {
+            "name": "Elettrico/Dati - Altro",
+            "value": 4
+          },
           {
             "name": "Cavi elettrici/dati danneggiati",
             "value": 3
-          },
-          {
-            "name": "Elettrico/Dati - Altro",
-            "value": 2
           },
           {
             "name": "Illuminazione",
