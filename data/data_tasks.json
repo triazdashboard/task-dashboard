@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-03 04:01",
+  "updated_at": "2026-12-04 04:01",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 940,
-    "completed": 823,
+    "total": 969,
+    "completed": 851,
     "sla_on_time_pct": 96,
-    "active": 110,
-    "late": 17
+    "active": 113,
+    "late": 16
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 734,
+      "completed": 760,
       "active": 72,
-      "late": 17
+      "late": 16
     },
     {
       "name": "Milano",
-      "completed": 65,
-      "active": 18,
+      "completed": 66,
+      "active": 22,
       "late": 0
     }
   ],
@@ -46,6 +46,7 @@
       "11-30",
       "12-01",
       "12-02",
+      "12-03",
       "12-07",
       "12-09",
       "12-15"
@@ -73,6 +74,7 @@
       54,
       51,
       50,
+      28,
       1,
       1,
       1
@@ -105,42 +107,42 @@
     },
     {
       "label": "Elettrico",
-      "value": 109
+      "value": 112
     },
     {
       "label": "Manutenzioni",
-      "value": 175
+      "value": 181
     },
     {
       "label": "Pulizie",
-      "value": 254
+      "value": 261
     }
   ],
   "correttive": {
-    "total": 266,
+    "total": 279,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 120,
+        "value": 129,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 56
+            "value": 62
           },
           {
             "name": "Allestimenti",
-            "value": 16
+            "value": 17
           },
           {
             "name": "Badge aziendali",
+            "value": 11
+          },
+          {
+            "name": "Mouse/Tastiera",
             "value": 10
           },
           {
             "name": "Locker",
-            "value": 9
-          },
-          {
-            "name": "Mouse/Tastiera",
             "value": 9
           },
           {
@@ -181,11 +183,11 @@
       },
       {
         "name": "Pulizia",
-        "value": 36,
+        "value": 37,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 28
+            "value": 29
           },
           {
             "name": "Straordinaria",
@@ -285,28 +287,28 @@
       },
       {
         "name": "Idraulico",
-        "value": 3,
+        "value": 5,
         "children": [
           {
             "name": "Riparazioni WC/Rubinetterie",
-            "value": 2
+            "value": 3
           },
           {
             "name": "Idraulico - Altro",
-            "value": 1
+            "value": 2
           }
         ]
       },
       {
         "name": "Segnalazione",
-        "value": 2,
+        "value": 3,
         "children": [
           {
-            "name": "Clima - S",
-            "value": 1
+            "name": "Altro - S",
+            "value": 2
           },
           {
-            "name": "Altro - S",
+            "name": "Clima - S",
             "value": 1
           }
         ]
