@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-04 04:01",
+  "updated_at": "2026-12-05 04:01",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 969,
-    "completed": 851,
-    "sla_on_time_pct": 96,
-    "active": 113,
-    "late": 16
+    "total": 993,
+    "completed": 889,
+    "sla_on_time_pct": 96.2,
+    "active": 101,
+    "late": 17
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 760,
-      "active": 72,
-      "late": 16
+      "completed": 789,
+      "active": 63,
+      "late": 17
     },
     {
       "name": "Milano",
-      "completed": 66,
-      "active": 22,
+      "completed": 74,
+      "active": 18,
       "late": 0
     }
   ],
@@ -47,6 +47,7 @@
       "12-01",
       "12-02",
       "12-03",
+      "12-04",
       "12-07",
       "12-09",
       "12-15"
@@ -75,6 +76,7 @@
       51,
       50,
       28,
+      38,
       1,
       1,
       1
@@ -103,31 +105,31 @@
     },
     {
       "label": "Idraulico",
-      "value": 64
+      "value": 65
     },
     {
       "label": "Elettrico",
-      "value": 112
+      "value": 115
     },
     {
       "label": "Manutenzioni",
-      "value": 181
+      "value": 187
     },
     {
       "label": "Pulizie",
-      "value": 261
+      "value": 268
     }
   ],
   "correttive": {
-    "total": 279,
+    "total": 286,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 129,
+        "value": 133,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 62
+            "value": 65
           },
           {
             "name": "Allestimenti",
@@ -158,11 +160,37 @@
             "value": 4
           },
           {
-            "name": "Periferiche IT",
+            "name": "Stampanti",
             "value": 2
           },
           {
-            "name": "Stampanti",
+            "name": "Periferiche IT",
+            "value": 2
+          }
+        ]
+      },
+      {
+        "name": "Pulizia",
+        "value": 38,
+        "children": [
+          {
+            "name": "Cleaning Altro",
+            "value": 29
+          },
+          {
+            "name": "Straordinaria",
+            "value": 4
+          },
+          {
+            "name": "Reintegro consumabili",
+            "value": 2
+          },
+          {
+            "name": "Serv. igienici",
+            "value": 2
+          },
+          {
+            "name": "Uffici",
             "value": 1
           }
         ]
@@ -182,34 +210,8 @@
         ]
       },
       {
-        "name": "Pulizia",
-        "value": 37,
-        "children": [
-          {
-            "name": "Cleaning Altro",
-            "value": 29
-          },
-          {
-            "name": "Straordinaria",
-            "value": 4
-          },
-          {
-            "name": "Reintegro consumabili",
-            "value": 2
-          },
-          {
-            "name": "Serv. igienici",
-            "value": 1
-          },
-          {
-            "name": "Uffici",
-            "value": 1
-          }
-        ]
-      },
-      {
         "name": "Manut. Edili",
-        "value": 28,
+        "value": 29,
         "children": [
           {
             "name": "Riparazione Arredi/Infissi",
@@ -217,7 +219,7 @@
           },
           {
             "name": "Edili Altro",
-            "value": 8
+            "value": 9
           },
           {
             "name": "Opere murarie",
@@ -241,11 +243,11 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 9,
+        "value": 10,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 9
+            "value": 10
           }
         ]
       },
