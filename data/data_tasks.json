@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-06 04:01",
+  "updated_at": "2026-12-07 04:01",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 993,
-    "completed": 889,
-    "sla_on_time_pct": 96.2,
-    "active": 101,
+    "total": 1012,
+    "completed": 907,
+    "sla_on_time_pct": 96.3,
+    "active": 102,
     "late": 17
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 789,
-      "active": 63,
+      "completed": 807,
+      "active": 64,
       "late": 17
     },
     {
@@ -50,7 +50,9 @@
       "12-04",
       "12-07",
       "12-09",
-      "12-15"
+      "12-14",
+      "12-15",
+      "12-21"
     ],
     "values": [
       34,
@@ -77,7 +79,9 @@
       50,
       28,
       38,
-      1,
+      15,
+      2,
+      2,
       1,
       1
     ]
@@ -113,7 +117,7 @@
     },
     {
       "label": "Manutenzioni",
-      "value": 187
+      "value": 188
     },
     {
       "label": "Pulizie",
@@ -121,7 +125,7 @@
     }
   ],
   "correttive": {
-    "total": 286,
+    "total": 304,
     "items": [
       {
         "name": "Servizi Ufficio",
@@ -170,6 +174,20 @@
         ]
       },
       {
+        "name": "Personnel Services",
+        "value": 56,
+        "children": [
+          {
+            "name": "Onboarding Persone",
+            "value": 31
+          },
+          {
+            "name": "On Exit Persone",
+            "value": 25
+          }
+        ]
+      },
+      {
         "name": "Pulizia",
         "value": 38,
         "children": [
@@ -192,20 +210,6 @@
           {
             "name": "Uffici",
             "value": 1
-          }
-        ]
-      },
-      {
-        "name": "Personnel Services",
-        "value": 38,
-        "children": [
-          {
-            "name": "Onboarding Persone",
-            "value": 21
-          },
-          {
-            "name": "On Exit Persone",
-            "value": 17
           }
         ]
       },
