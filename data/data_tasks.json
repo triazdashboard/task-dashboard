@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-07 04:01",
+  "updated_at": "2026-12-08 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1012,
-    "completed": 907,
-    "sla_on_time_pct": 96.3,
-    "active": 102,
-    "late": 17
+    "total": 1052,
+    "completed": 930,
+    "sla_on_time_pct": 96.2,
+    "active": 114,
+    "late": 27
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 807,
-      "active": 64,
-      "late": 17
+      "completed": 830,
+      "active": 65,
+      "late": 27
     },
     {
       "name": "Milano",
@@ -79,7 +79,7 @@
       50,
       28,
       38,
-      15,
+      38,
       2,
       2,
       1,
@@ -109,47 +109,47 @@
     },
     {
       "label": "Idraulico",
-      "value": 65
+      "value": 66
     },
     {
       "label": "Elettrico",
-      "value": 115
+      "value": 122
     },
     {
       "label": "Manutenzioni",
-      "value": 188
+      "value": 194
     },
     {
       "label": "Pulizie",
-      "value": 268
+      "value": 289
     }
   ],
   "correttive": {
-    "total": 304,
+    "total": 309,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 133,
+        "value": 138,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 65
+            "value": 68
           },
           {
             "name": "Allestimenti",
             "value": 17
           },
           {
+            "name": "Mouse/Tastiera",
+            "value": 11
+          },
+          {
             "name": "Badge aziendali",
             "value": 11
           },
           {
-            "name": "Mouse/Tastiera",
-            "value": 10
-          },
-          {
             "name": "Locker",
-            "value": 9
+            "value": 10
           },
           {
             "name": "Facchinaggio",
