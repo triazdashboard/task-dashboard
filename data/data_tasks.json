@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-08 04:00",
+  "updated_at": "2026-12-09 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1052,
+    "total": 1068,
     "completed": 930,
     "sla_on_time_pct": 96.2,
-    "active": 114,
+    "active": 130,
     "late": 27
   },
   "sede": [
     {
       "name": "Roma",
       "completed": 830,
-      "active": 65,
+      "active": 80,
       "late": 27
     },
     {
@@ -113,15 +113,15 @@
     },
     {
       "label": "Elettrico",
-      "value": 122
+      "value": 125
     },
     {
       "label": "Manutenzioni",
-      "value": 194
+      "value": 200
     },
     {
       "label": "Pulizie",
-      "value": 289
+      "value": 296
     }
   ],
   "correttive": {
