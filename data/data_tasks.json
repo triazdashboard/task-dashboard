@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-09 04:00",
+  "updated_at": "2026-12-10 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1068,
-    "completed": 930,
-    "sla_on_time_pct": 96.2,
-    "active": 130,
-    "late": 27
+    "total": 1081,
+    "completed": 996,
+    "sla_on_time_pct": 94,
+    "active": 82,
+    "late": 0
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 830,
-      "active": 80,
-      "late": 27
+      "completed": 890,
+      "active": 59,
+      "late": 0
     },
     {
       "name": "Milano",
-      "completed": 74,
-      "active": 18,
+      "completed": 78,
+      "active": 19,
       "late": 0
     }
   ],
@@ -79,8 +79,8 @@
       50,
       28,
       38,
-      38,
-      2,
+      40,
+      66,
       2,
       1,
       1
@@ -113,11 +113,11 @@
     },
     {
       "label": "Elettrico",
-      "value": 125
+      "value": 126
     },
     {
       "label": "Manutenzioni",
-      "value": 200
+      "value": 202
     },
     {
       "label": "Pulizie",
@@ -125,26 +125,26 @@
     }
   ],
   "correttive": {
-    "total": 309,
+    "total": 319,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 138,
+        "value": 142,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 68
+            "value": 70
           },
           {
             "name": "Allestimenti",
-            "value": 17
-          },
-          {
-            "name": "Mouse/Tastiera",
-            "value": 11
+            "value": 18
           },
           {
             "name": "Badge aziendali",
+            "value": 12
+          },
+          {
+            "name": "Mouse/Tastiera",
             "value": 11
           },
           {
@@ -189,11 +189,11 @@
       },
       {
         "name": "Pulizia",
-        "value": 38,
+        "value": 39,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 29
+            "value": 30
           },
           {
             "name": "Straordinaria",
@@ -215,11 +215,11 @@
       },
       {
         "name": "Manut. Edili",
-        "value": 29,
+        "value": 31,
         "children": [
           {
             "name": "Riparazione Arredi/Infissi",
-            "value": 18
+            "value": 20
           },
           {
             "name": "Edili Altro",
@@ -233,11 +233,11 @@
       },
       {
         "name": "Catering/Vending",
-        "value": 13,
+        "value": 14,
         "children": [
           {
             "name": "Catering/Vend.",
-            "value": 7
+            "value": 8
           },
           {
             "name": "Distr. Automatici",
@@ -247,11 +247,11 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 10,
+        "value": 11,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 10
+            "value": 11
           }
         ]
       },
@@ -320,21 +320,21 @@
         ]
       },
       {
+        "name": "Int. Esterni",
+        "value": 2,
+        "children": [
+          {
+            "name": "Altro",
+            "value": 2
+          }
+        ]
+      },
+      {
         "name": "Condizionamento",
         "value": 1,
         "children": [
           {
             "name": "Troppo freddo/caldo",
-            "value": 1
-          }
-        ]
-      },
-      {
-        "name": "Int. Esterni",
-        "value": 1,
-        "children": [
-          {
-            "name": "Altro",
             "value": 1
           }
         ]
