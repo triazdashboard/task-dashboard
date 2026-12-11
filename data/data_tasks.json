@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-10 04:00",
+  "updated_at": "2026-12-11 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1081,
-    "completed": 996,
-    "sla_on_time_pct": 94,
-    "active": 82,
+    "total": 1111,
+    "completed": 1031,
+    "sla_on_time_pct": 94.2,
+    "active": 77,
     "late": 0
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 890,
-      "active": 59,
+      "completed": 919,
+      "active": 54,
       "late": 0
     },
     {
       "name": "Milano",
-      "completed": 78,
-      "active": 19,
+      "completed": 82,
+      "active": 20,
       "late": 0
     }
   ],
@@ -50,6 +50,7 @@
       "12-04",
       "12-07",
       "12-09",
+      "12-10",
       "12-14",
       "12-15",
       "12-21"
@@ -81,6 +82,7 @@
       38,
       40,
       66,
+      35,
       2,
       1,
       1
@@ -113,31 +115,31 @@
     },
     {
       "label": "Elettrico",
-      "value": 126
+      "value": 129
     },
     {
       "label": "Manutenzioni",
-      "value": 202
+      "value": 208
     },
     {
       "label": "Pulizie",
-      "value": 296
+      "value": 303
     }
   ],
   "correttive": {
-    "total": 319,
+    "total": 333,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 142,
+        "value": 148,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Allestimenti",
-            "value": 18
+            "value": 19
           },
           {
             "name": "Badge aziendali",
@@ -189,11 +191,11 @@
       },
       {
         "name": "Pulizia",
-        "value": 39,
+        "value": 43,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 30
+            "value": 34
           },
           {
             "name": "Straordinaria",
@@ -233,25 +235,25 @@
       },
       {
         "name": "Catering/Vending",
-        "value": 14,
+        "value": 17,
         "children": [
           {
             "name": "Catering/Vend.",
-            "value": 8
+            "value": 9
           },
           {
             "name": "Distr. Automatici",
-            "value": 6
+            "value": 8
           }
         ]
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 11,
+        "value": 12,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 11
+            "value": 12
           }
         ]
       },
