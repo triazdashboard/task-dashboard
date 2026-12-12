@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-11 04:00",
+  "updated_at": "2026-12-12 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1111,
-    "completed": 1031,
-    "sla_on_time_pct": 94.2,
-    "active": 77,
+    "total": 1133,
+    "completed": 1064,
+    "sla_on_time_pct": 94.4,
+    "active": 66,
     "late": 0
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 919,
-      "active": 54,
+      "completed": 946,
+      "active": 44,
       "late": 0
     },
     {
       "name": "Milano",
-      "completed": 82,
+      "completed": 86,
       "active": 20,
       "late": 0
     }
@@ -51,6 +51,7 @@
       "12-07",
       "12-09",
       "12-10",
+      "12-11",
       "12-14",
       "12-15",
       "12-21"
@@ -83,6 +84,7 @@
       40,
       66,
       35,
+      33,
       2,
       1,
       1
@@ -111,35 +113,35 @@
     },
     {
       "label": "Idraulico",
-      "value": 66
+      "value": 67
     },
     {
       "label": "Elettrico",
-      "value": 129
+      "value": 132
     },
     {
       "label": "Manutenzioni",
-      "value": 208
+      "value": 214
     },
     {
       "label": "Pulizie",
-      "value": 303
+      "value": 310
     }
   ],
   "correttive": {
-    "total": 333,
+    "total": 338,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 148,
+        "value": 151,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 75
+            "value": 77
           },
           {
             "name": "Allestimenti",
-            "value": 19
+            "value": 20
           },
           {
             "name": "Badge aziendali",
@@ -191,11 +193,11 @@
       },
       {
         "name": "Pulizia",
-        "value": 43,
+        "value": 44,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 34
+            "value": 35
           },
           {
             "name": "Straordinaria",
@@ -249,11 +251,11 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 12,
+        "value": 13,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 12
+            "value": 13
           }
         ]
       },
