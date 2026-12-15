@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-14 04:00",
+  "updated_at": "2026-12-15 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1133,
-    "completed": 1064,
+    "total": 1176,
+    "completed": 1096,
     "sla_on_time_pct": 94.4,
-    "active": 66,
+    "active": 76,
     "late": 0
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 946,
-      "active": 44,
+      "completed": 968,
+      "active": 59,
       "late": 0
     },
     {
       "name": "Milano",
-      "completed": 86,
-      "active": 20,
+      "completed": 94,
+      "active": 16,
       "late": 0
     }
   ],
@@ -85,7 +85,7 @@
       66,
       35,
       33,
-      2,
+      34,
       1,
       1
     ]
@@ -113,43 +113,43 @@
     },
     {
       "label": "Idraulico",
-      "value": 67
+      "value": 68
     },
     {
       "label": "Elettrico",
-      "value": 132
+      "value": 139
     },
     {
       "label": "Manutenzioni",
-      "value": 214
+      "value": 220
     },
     {
       "label": "Pulizie",
-      "value": 310
+      "value": 332
     }
   ],
   "correttive": {
-    "total": 338,
+    "total": 345,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 151,
+        "value": 156,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 77
+            "value": 79
           },
           {
             "name": "Allestimenti",
-            "value": 20
+            "value": 21
+          },
+          {
+            "name": "Mouse/Tastiera",
+            "value": 12
           },
           {
             "name": "Badge aziendali",
             "value": 12
-          },
-          {
-            "name": "Mouse/Tastiera",
-            "value": 11
           },
           {
             "name": "Locker",
@@ -169,7 +169,7 @@
           },
           {
             "name": "Stampanti",
-            "value": 2
+            "value": 3
           },
           {
             "name": "Periferiche IT",
@@ -237,11 +237,11 @@
       },
       {
         "name": "Catering/Vending",
-        "value": 17,
+        "value": 18,
         "children": [
           {
             "name": "Catering/Vend.",
-            "value": 9
+            "value": 10
           },
           {
             "name": "Distr. Automatici",
@@ -261,7 +261,7 @@
       },
       {
         "name": "Elettrico/Dati",
-        "value": 9,
+        "value": 10,
         "children": [
           {
             "name": "Elettrico/Dati - Altro",
@@ -273,7 +273,7 @@
           },
           {
             "name": "Illuminazione",
-            "value": 2
+            "value": 3
           }
         ]
       },
