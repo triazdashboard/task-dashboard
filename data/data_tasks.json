@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-17 04:00",
+  "updated_at": "2026-12-18 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1234,
-    "completed": 1177,
-    "sla_on_time_pct": 94.7,
-    "active": 54,
-    "late": 1
+    "total": 1281,
+    "completed": 1223,
+    "sla_on_time_pct": 94.9,
+    "active": 55,
+    "late": 2
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 1045,
-      "active": 37,
-      "late": 1
+      "completed": 1069,
+      "active": 34,
+      "late": 2
     },
     {
       "name": "Milano",
-      "completed": 95,
-      "active": 16,
+      "completed": 116,
+      "active": 19,
       "late": 0
     }
   ],
@@ -56,6 +56,7 @@
       "12-15",
       "12-16",
       "12-17",
+      "12-18",
       "12-21",
       "12-23",
       "12-28",
@@ -93,10 +94,11 @@
       34,
       39,
       32,
-      8,
+      51,
       1,
       1,
       1,
+      3,
       1
     ]
   },
@@ -127,31 +129,31 @@
     },
     {
       "label": "Elettrico",
-      "value": 145
+      "value": 148
     },
     {
       "label": "Manutenzioni",
-      "value": 233
+      "value": 239
     },
     {
       "label": "Pulizie",
-      "value": 346
+      "value": 353
     }
   ],
   "correttive": {
-    "total": 370,
+    "total": 401,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 161,
+        "value": 166,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 81
+            "value": 85
           },
           {
             "name": "Allestimenti",
-            "value": 21
+            "value": 22
           },
           {
             "name": "Mouse/Tastiera",
@@ -189,36 +191,36 @@
       },
       {
         "name": "Personnel Services",
-        "value": 74,
+        "value": 93,
         "children": [
           {
             "name": "Onboarding Persone",
-            "value": 41
+            "value": 51
           },
           {
             "name": "On Exit Persone",
-            "value": 33
+            "value": 42
           }
         ]
       },
       {
         "name": "Pulizia",
-        "value": 45,
+        "value": 48,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 36
+            "value": 38
           },
           {
             "name": "Straordinaria",
             "value": 4
           },
           {
-            "name": "Reintegro consumabili",
-            "value": 2
+            "name": "Serv. igienici",
+            "value": 3
           },
           {
-            "name": "Serv. igienici",
+            "name": "Reintegro consumabili",
             "value": 2
           },
           {
@@ -229,11 +231,11 @@
       },
       {
         "name": "Manut. Edili",
-        "value": 32,
+        "value": 34,
         "children": [
           {
             "name": "Riparazione Arredi/Infissi",
-            "value": 20
+            "value": 22
           },
           {
             "name": "Edili Altro",
@@ -261,11 +263,11 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 13,
+        "value": 14,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 13
+            "value": 14
           }
         ]
       },
@@ -349,6 +351,16 @@
         "children": [
           {
             "name": "Troppo freddo/caldo",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Ass. Ut. Tririga",
+        "value": 1,
+        "children": [
+          {
+            "name": "Altro",
             "value": 1
           }
         ]
