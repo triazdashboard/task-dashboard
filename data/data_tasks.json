@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-23 04:00",
+  "updated_at": "2026-12-24 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1394,
-    "completed": 1349,
+    "total": 1413,
+    "completed": 1365,
     "sla_on_time_pct": 95.2,
-    "active": 42,
+    "active": 45,
     "late": 1
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 1172,
-      "active": 29,
+      "completed": 1185,
+      "active": 31,
       "late": 1
     },
     {
       "name": "Milano",
-      "completed": 136,
+      "completed": 139,
       "active": 12,
       "late": 0
     }
@@ -99,7 +99,7 @@
       50,
       40,
       38,
-      1,
+      17,
       3,
       1
     ]
@@ -131,27 +131,27 @@
     },
     {
       "label": "Elettrico",
-      "value": 161
+      "value": 164
     },
     {
       "label": "Manutenzioni",
-      "value": 258
+      "value": 264
     },
     {
       "label": "Pulizie",
-      "value": 388
+      "value": 395
     }
   ],
   "correttive": {
-    "total": 445,
+    "total": 448,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 201,
+        "value": 204,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 95
+            "value": 96
           },
           {
             "name": "Badge aziendali",
@@ -159,7 +159,7 @@
           },
           {
             "name": "Allestimenti",
-            "value": 27
+            "value": 29
           },
           {
             "name": "Mouse/Tastiera",
