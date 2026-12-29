@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-28 04:00",
+  "updated_at": "2026-12-29 04:00",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1446,
-    "completed": 1365,
-    "sla_on_time_pct": 95.2,
-    "active": 78,
+    "total": 1473,
+    "completed": 1426,
+    "sla_on_time_pct": 95.4,
+    "active": 43,
     "late": 1
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 1185,
-      "active": 62,
+      "completed": 1232,
+      "active": 37,
       "late": 1
     },
     {
       "name": "Milano",
-      "completed": 139,
-      "active": 12,
+      "completed": 150,
+      "active": 4,
       "late": 0
     }
   ],
@@ -100,7 +100,7 @@
       40,
       38,
       17,
-      3,
+      64,
       1
     ]
   },
@@ -127,47 +127,47 @@
     },
     {
       "label": "Idraulico",
-      "value": 71
+      "value": 72
     },
     {
       "label": "Elettrico",
-      "value": 170
+      "value": 177
     },
     {
       "label": "Manutenzioni",
-      "value": 276
+      "value": 271
     },
     {
       "label": "Pulizie",
-      "value": 409
+      "value": 416
     }
   ],
   "correttive": {
-    "total": 448,
+    "total": 465,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 204,
+        "value": 218,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 96
+            "value": 101
           },
           {
             "name": "Badge aziendali",
-            "value": 32
+            "value": 35
           },
           {
             "name": "Allestimenti",
-            "value": 29
+            "value": 30
           },
           {
             "name": "Mouse/Tastiera",
-            "value": 13
+            "value": 15
           },
           {
             "name": "Locker",
-            "value": 10
+            "value": 13
           },
           {
             "name": "Facchinaggio",
@@ -265,21 +265,21 @@
       },
       {
         "name": "Gest. Spedizioni",
-        "value": 15,
+        "value": 16,
         "children": [
           {
             "name": "Sped./Ric. IT",
-            "value": 15
+            "value": 16
           }
         ]
       },
       {
         "name": "Elettrico/Dati",
-        "value": 10,
+        "value": 11,
         "children": [
           {
             "name": "Elettrico/Dati - Altro",
-            "value": 4
+            "value": 5
           },
           {
             "name": "Cavi elettrici/dati danneggiati",
@@ -338,22 +338,26 @@
         ]
       },
       {
+        "name": "Condizionamento",
+        "value": 2,
+        "children": [
+          {
+            "name": "Troppo freddo/caldo",
+            "value": 1
+          },
+          {
+            "name": "Condizionamento - Altro",
+            "value": 1
+          }
+        ]
+      },
+      {
         "name": "Int. Esterni",
         "value": 2,
         "children": [
           {
             "name": "Altro",
             "value": 2
-          }
-        ]
-      },
-      {
-        "name": "Condizionamento",
-        "value": 1,
-        "children": [
-          {
-            "name": "Troppo freddo/caldo",
-            "value": 1
           }
         ]
       },
