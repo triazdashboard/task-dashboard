@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-29 19:45",
+  "updated_at": "2026-12-30 04:01",
   "period_label": "Nov - Dic 2026",
   "kpi": {
-    "total": 1473,
-    "completed": 1426,
-    "sla_on_time_pct": 95.4,
-    "active": 43,
+    "total": 1493,
+    "completed": 1456,
+    "sla_on_time_pct": 95.5,
+    "active": 33,
     "late": 1
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 1232,
-      "active": 37,
+      "completed": 1258,
+      "active": 27,
       "late": 1
     },
     {
       "name": "Milano",
-      "completed": 150,
+      "completed": 153,
       "active": 4,
       "late": 0
     }
@@ -61,6 +61,7 @@
       "12-22",
       "12-23",
       "12-28",
+      "12-29",
       "12-30"
     ],
     "values": [
@@ -101,6 +102,7 @@
       38,
       17,
       64,
+      30,
       1
     ]
   },
@@ -131,27 +133,27 @@
     },
     {
       "label": "Elettrico",
-      "value": 177
+      "value": 180
     },
     {
       "label": "Manutenzioni",
-      "value": 271
+      "value": 277
     },
     {
       "label": "Pulizie",
-      "value": 416
+      "value": 423
     }
   ],
   "correttive": {
-    "total": 465,
+    "total": 469,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 218,
+        "value": 221,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 101
+            "value": 102
           },
           {
             "name": "Badge aziendali",
@@ -159,7 +161,7 @@
           },
           {
             "name": "Allestimenti",
-            "value": 30
+            "value": 31
           },
           {
             "name": "Mouse/Tastiera",
@@ -188,6 +190,10 @@
           {
             "name": "Periferiche IT",
             "value": 2
+          },
+          {
+            "name": "Servizi Esterni",
+            "value": 1
           }
         ]
       },
@@ -293,18 +299,18 @@
       },
       {
         "name": "Ass. Tecn. Tririga",
-        "value": 6,
+        "value": 7,
         "children": [
           {
             "name": "Gestione Account",
             "value": 4
           },
           {
-            "name": "Reservation",
-            "value": 1
+            "name": "Altro",
+            "value": 2
           },
           {
-            "name": "Altro",
+            "name": "Reservation",
             "value": 1
           }
         ]
