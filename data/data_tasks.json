@@ -1,49 +1,30 @@
 {
-  "updated_at": "2026-12-31 04:01",
-  "period_label": "Nov - Dic 2026",
+  "updated_at": "2027-01-01 04:01",
+  "period_label": "Dic - Gen 2027",
   "kpi": {
-    "total": 1518,
-    "completed": 1485,
-    "sla_on_time_pct": 95.5,
+    "total": 748,
+    "completed": 718,
+    "sla_on_time_pct": 98.7,
     "active": 29,
     "late": 1
   },
   "sede": [
     {
       "name": "Roma",
-      "completed": 1279,
+      "completed": 571,
       "active": 27,
       "late": 1
     },
     {
       "name": "Milano",
-      "completed": 160,
+      "completed": 124,
       "active": 0,
       "late": 0
     }
   ],
   "trend": {
     "dates": [
-      "11-03",
-      "11-04",
-      "11-05",
-      "11-06",
-      "11-09",
-      "11-10",
-      "11-11",
-      "11-12",
-      "11-13",
-      "11-16",
-      "11-17",
-      "11-18",
-      "11-19",
-      "11-20",
-      "11-23",
-      "11-24",
-      "11-25",
-      "11-26",
-      "11-27",
-      "11-30",
+      "01-07",
       "12-01",
       "12-02",
       "12-03",
@@ -65,40 +46,21 @@
       "12-30"
     ],
     "values": [
-      34,
-      29,
-      27,
+      1,
+      49,
       43,
-      35,
-      37,
+      25,
+      32,
+      39,
+      41,
       34,
       32,
-      38,
-      20,
-      39,
-      38,
-      27,
-      51,
-      37,
-      33,
       34,
-      46,
-      31,
-      54,
-      51,
-      50,
-      28,
       38,
-      40,
-      66,
-      35,
-      33,
-      34,
-      39,
       32,
       51,
-      50,
-      40,
+      49,
+      39,
       38,
       17,
       64,
@@ -108,102 +70,86 @@
   },
   "programmate": [
     {
+      "label": "Edili",
+      "value": 1
+    },
+    {
       "label": "Meter Reading",
-      "value": 8
+      "value": 4
     },
     {
       "label": "Antincendio",
-      "value": 12
-    },
-    {
-      "label": "Edili",
-      "value": 12
-    },
-    {
-      "label": "Sicurezza - Preventive",
-      "value": 15
+      "value": 8
     },
     {
       "label": "Climatizzazione",
-      "value": 25
+      "value": 9
     },
     {
       "label": "Idraulico",
-      "value": 72
+      "value": 16
     },
     {
       "label": "Elettrico",
-      "value": 183
+      "value": 92
     },
     {
       "label": "Manutenzioni",
-      "value": 283
+      "value": 143
     },
     {
       "label": "Pulizie",
-      "value": 430
+      "value": 202
     }
   ],
   "correttive": {
-    "total": 478,
+    "total": 273,
     "items": [
       {
         "name": "Servizi Ufficio",
-        "value": 225,
+        "value": 125,
         "children": [
           {
             "name": "Servizi Altro",
-            "value": 103
+            "value": 57
           },
           {
             "name": "Badge aziendali",
-            "value": 35
+            "value": 26
           },
           {
             "name": "Allestimenti",
-            "value": 32
+            "value": 22
           },
           {
             "name": "Mouse/Tastiera",
-            "value": 16
-          },
-          {
-            "name": "Locker",
-            "value": 13
-          },
-          {
-            "name": "Facchinaggio",
-            "value": 7
-          },
-          {
-            "name": "Service Desk IT",
-            "value": 6
+            "value": 9
           },
           {
             "name": "Stampanti",
-            "value": 5
-          },
-          {
-            "name": "Riparazione Stampanti, Fotocopiatrici, Fax, Reintegro carta, cambio toner",
             "value": 4
           },
           {
-            "name": "Periferiche IT",
-            "value": 2
+            "name": "Locker",
+            "value": 4
           },
           {
             "name": "Servizi Esterni",
             "value": 2
+          },
+          {
+            "name": "Facchinaggio",
+            "value": 1
           }
         ]
       },
       {
         "name": "Personnel Services",
-        "value": 93,
+        "value": 87,
         "children": [
           {
             "name": "Onboarding Persone",
-            "value": 51
+            "value": 45
           },
           {
             "name": "On Exit Persone",
@@ -213,144 +159,122 @@
       },
       {
         "name": "Pulizia",
-        "value": 54,
+        "value": 19,
         "children": [
           {
             "name": "Cleaning Altro",
-            "value": 44
-          },
-          {
-            "name": "Straordinaria",
-            "value": 4
+            "value": 17
           },
           {
             "name": "Serv. igienici",
-            "value": 3
-          },
-          {
-            "name": "Reintegro consumabili",
             "value": 2
-          },
-          {
-            "name": "Uffici",
-            "value": 1
           }
         ]
       },
       {
         "name": "Manut. Edili",
-        "value": 36,
+        "value": 11,
         "children": [
           {
             "name": "Riparazione Arredi/Infissi",
-            "value": 23
+            "value": 8
           },
           {
             "name": "Edili Altro",
-            "value": 11
-          },
-          {
-            "name": "Opere murarie",
-            "value": 2
-          }
-        ]
-      },
-      {
-        "name": "Catering/Vending",
-        "value": 21,
-        "children": [
-          {
-            "name": "Catering/Vend.",
-            "value": 12
-          },
-          {
-            "name": "Distr. Automatici",
-            "value": 9
-          }
-        ]
-      },
-      {
-        "name": "Gest. Spedizioni",
-        "value": 16,
-        "children": [
-          {
-            "name": "Sped./Ric. IT",
-            "value": 16
-          }
-        ]
-      },
-      {
-        "name": "Elettrico/Dati",
-        "value": 13,
-        "children": [
-          {
-            "name": "Elettrico/Dati - Altro",
-            "value": 6
-          },
-          {
-            "name": "Cavi elettrici/dati danneggiati",
-            "value": 4
-          },
-          {
-            "name": "Illuminazione",
             "value": 3
           }
         ]
       },
       {
-        "name": "Ass. Tecn. Tririga",
-        "value": 7,
+        "name": "Gest. Spedizioni",
+        "value": 9,
         "children": [
           {
-            "name": "Gestione Account",
+            "name": "Sped./Ric. IT",
+            "value": 9
+          }
+        ]
+      },
+      {
+        "name": "Catering/Vending",
+        "value": 9,
+        "children": [
+          {
+            "name": "Catering/Vend.",
+            "value": 6
+          },
+          {
+            "name": "Distr. Automatici",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Elettrico/Dati",
+        "value": 6,
+        "children": [
+          {
+            "name": "Elettrico/Dati - Altro",
             "value": 4
           },
           {
-            "name": "Altro",
-            "value": 2
+            "name": "Illuminazione",
+            "value": 1
           },
           {
-            "name": "Reservation",
+            "name": "Cavi elettrici/dati danneggiati",
             "value": 1
           }
         ]
       },
       {
         "name": "Idraulico",
-        "value": 5,
+        "value": 2,
         "children": [
           {
             "name": "Riparazioni WC/Rubinetterie",
-            "value": 3
+            "value": 1
           },
           {
             "name": "Idraulico - Altro",
-            "value": 2
+            "value": 1
           }
         ]
       },
       {
         "name": "Segnalazione",
-        "value": 3,
+        "value": 1,
         "children": [
           {
             "name": "Altro - S",
-            "value": 2
-          },
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Int. Esterni",
+        "value": 1,
+        "children": [
           {
-            "name": "Clima - S",
+            "name": "Altro",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Ass. Ut. Tririga",
+        "value": 1,
+        "children": [
+          {
+            "name": "Altro",
             "value": 1
           }
         ]
       },
       {
         "name": "Condizionamento",
-        "value": 2,
+        "value": 1,
         "children": [
-          {
-            "name": "Troppo freddo/caldo",
-            "value": 1
-          },
           {
             "name": "Condizionamento - Altro",
             "value": 1
@@ -358,17 +282,7 @@
         ]
       },
       {
-        "name": "Int. Esterni",
-        "value": 2,
-        "children": [
-          {
-            "name": "Altro",
-            "value": 2
-          }
-        ]
-      },
-      {
-        "name": "Ass. Ut. Tririga",
+        "name": "Ass. Tecn. Tririga",
         "value": 1,
         "children": [
           {
