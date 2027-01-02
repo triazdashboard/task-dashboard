@@ -1,24 +1,24 @@
 {
-  "updated_at": "2027-01-01 04:01",
+  "updated_at": "2027-01-02 04:00",
   "period_label": "Dic - Gen 2027",
   "kpi": {
-    "total": 748,
+    "total": 868,
     "completed": 718,
     "sla_on_time_pct": 98.7,
-    "active": 29,
+    "active": 149,
     "late": 1
   },
   "sede": [
     {
       "name": "Roma",
       "completed": 571,
-      "active": 27,
+      "active": 125,
       "late": 1
     },
     {
       "name": "Milano",
       "completed": 124,
-      "active": 0,
+      "active": 1,
       "late": 0
     }
   ],
@@ -71,35 +71,35 @@
   "programmate": [
     {
       "label": "Edili",
-      "value": 1
+      "value": 2
     },
     {
       "label": "Meter Reading",
-      "value": 4
-    },
-    {
-      "label": "Antincendio",
       "value": 8
     },
     {
       "label": "Climatizzazione",
-      "value": 9
+      "value": 20
     },
     {
       "label": "Idraulico",
-      "value": 16
+      "value": 25
+    },
+    {
+      "label": "Antincendio",
+      "value": 37
     },
     {
       "label": "Elettrico",
-      "value": 92
+      "value": 108
     },
     {
       "label": "Manutenzioni",
-      "value": 143
+      "value": 174
     },
     {
       "label": "Pulizie",
-      "value": 202
+      "value": 221
     }
   ],
   "correttive": {
